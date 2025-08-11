@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Pages Deployment Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="main-title">🚀 GitHub Pages Deployment Simulator</h1>
+            <p class="subtitle">Learn to deploy your portfolio website step by step</p>
+        </header>
+        
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <div class="progress-text">
+                <span id="progress-text">Step 1 of 8</span>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Left Panel - Steps and Instructions -->
+            <div class="left-panel">
+                <!-- Step Navigation -->
+                <div class="steps-nav">
+                    <h3>📋 Deployment Steps</h3>
+                    <ul class="steps-list" id="steps-list">
+                        <!-- Steps will be populated by JavaScript -->
+                    </ul>
+                </div>
+
+                <!-- Current Step Details -->
+                <div class="step-details" id="step-details">
+                    <!-- Step content will be populated by JavaScript -->
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="step-actions">
+                    <button class="btn btn--secondary" id="prev-btn" disabled>← Previous</button>
+                    <button class="btn btn--primary" id="next-btn">Next Step →</button>
+                    <button class="btn btn--primary" id="complete-btn" style="display: none;">🎉 Complete!</button>
+                </div>
+            </div>
+
+            <!-- Right Panel - Interactive Elements -->
+            <div class="right-panel">
+                <!-- Terminal Simulator -->
+                <div class="terminal-container" id="terminal-container">
+                    <div class="terminal-header">
+                        <div class="terminal-controls">
+                            <span class="control red"></span>
+                            <span class="control yellow"></span>
+                            <span class="control green"></span>
+                        </div>
+                        <span class="terminal-title">Terminal</span>
+                    </div>
+                    <div class="terminal-body" id="terminal-body">
+                        <div class="terminal-prompt">
+                            <span class="prompt">~/portfolio $</span>
+                            <span class="cursor">|</span>
+                        </div>
+                    </div>
+                    <div class="terminal-input-container">
+                        <span class="prompt">~/portfolio $</span>
+                        <input type="text" class="terminal-input" id="terminal-input" placeholder="Type git commands here...">
+                    </div>
+                </div>
+
+                <!-- GitHub Interface Mockup -->
+                <div class="github-container" id="github-container" style="display: none;">
+                    <div class="github-header">
+                        <div class="github-logo">📁 GitHub</div>
+                        <div class="repo-name">username/username.github.io</div>
+                    </div>
+                    <div class="github-content" id="github-content">
+                        <!-- GitHub content will be populated -->
+                    </div>
+                </div>
+
+                <!-- Portfolio Preview -->
+                <div class="preview-container" id="preview-container" style="display: none;">
+                    <div class="preview-header">
+                        <div class="preview-url">https://username.github.io</div>
+                        <span class="status-indicator" id="status-indicator">🔄 Deploying...</span>
+                    </div>
+                    <div class="preview-content">
+                        <div class="portfolio-preview">
+                            <div class="preview-header-bar">
+                                <h1>John Doe</h1>
+                                <p>Full Stack Developer</p>
+                            </div>
+                            <div class="preview-nav">
+                                <span>Home</span>
+                                <span>About</span>
+                                <span>Projects</span>
+                                <span>Contact</span>
+                            </div>
+                            <div class="preview-hero">
+                                <h2>Welcome to My Portfolio</h2>
+                                <p>Showcasing my projects and skills</p>
+                            </div>
+                            <div class="preview-projects">
+                                <div class="project-card">
+                                    <h3>Project 1</h3>
+                                    <p>Web Application</p>
+                                </div>
+                                <div class="project-card">
+                                    <h3>Project 2</h3>
+                                    <p>Mobile App</p>
+                                </div>
+                                <div class="project-card">
+                                    <h3>Project 3</h3>
+                                    <p>API Service</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Success Modal -->
+        <div class="modal hidden" id="success-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>🎉 Congratulations!</h3>
+                </div>
+                <div class="modal-body">
+                    <p>You've successfully completed the GitHub Pages deployment process!</p>
+                    <p>Your portfolio is now live at:</p>
+                    <div class="live-url">
+                        <a href="#" target="_blank">https://username.github.io</a>
+                    </div>
+                    <div class="achievement-badges">
+                        <span class="badge">🏆 Deployment Master</span>
+                        <span class="badge">⚡ Git Pro</span>
+                        <span class="badge">🌐 Web Publisher</span>
+                    </div>
+                    <h4>What you learned:</h4>
+                    <ul class="learning-points">
+                        <li>✅ Version control with Git</li>
+                        <li>✅ Repository management</li>
+                        <li>✅ Static site hosting</li>
+                        <li>✅ Deployment workflow</li>
+                        <li>✅ GitHub Pages configuration</li>
+                    </ul>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn btn--primary" id="restart-btn">🔄 Try Again</button>
+                    <button class="btn btn--secondary" id="close-success-modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating particles -->
+    <div class="particles" id="particles"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

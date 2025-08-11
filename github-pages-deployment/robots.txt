@@ -1,0 +1,16 @@
+# robots.txt for GitHub Pages Portfolio
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://yourusername.github.io/sitemap.xml
+
+# Disallow common non-content paths
+Disallow: /assets/
+Disallow: /*.js$
+Disallow: /*.css$
+
+# Allow important assets for indexing
+Allow: /assets/images/
+Allow: /assets/css/style.css
